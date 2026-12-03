@@ -29,19 +29,8 @@ Nurse Connect is a home healthcare website designed to present healthcare servic
 
 ## Live Website
 
-[Visit Nurse Connect](https://ibrahim545adam.github.io/nurse-connect-updated/)
+[Visit Nurse Connect]()
 
 ## Developer
-
-## Website Screenshots
-
-### Homepage
-![Nurse Connect Homepage](screenshots/homepage.png)
-
-### Services
-![Nurse Connect Services](screenshots/services.png)
-
-### Contact
-![Nurse Connect Contact](screenshots/contact.png)
 
 Developed as a web development project using HTML and CSS.
