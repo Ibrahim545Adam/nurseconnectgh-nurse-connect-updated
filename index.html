@@ -1,261 +1,234 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Nurse Connect | Professional Home Healthcare</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nurse Connect provides professional, compassionate home healthcare services. Contact our team to enquire or book an appointment.">
+  <meta name="theme-color" content="#102b3f">
+  <title>Nurse Connect | Compassionate Home Healthcare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Nurse Connect home">
+        <span class="brand-mark" aria-hidden="true">✚</span>
+        <span class="brand-name">Nurse<span>Connect</span><small>HOME HEALTHCARE</small></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a class="active" href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="nav-cta" href="#booking">Book a visit <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
 
-    <!-- Navigation -->
-    <header class="navbar">
-        <div class="container">
-
-            <div class="logo">
-                Nurse Connect
-            </div>
-
-            <nav>
-                <ul class="nav-links">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
-
-        </div>
-    </header>
-
-
-    <!-- Hero Section -->
-    <main>
-
+  <main>
     <section class="hero" id="home">
-
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
         <div class="hero-content">
-
-            <h1>
-                Professional Healthcare,
-                Right Where You Need It
-            </h1>
-
-            <p>
-                Quality and compassionate healthcare services
-                delivered with professionalism and care.
-            </p>
-
-            <a href="#services" class="btn btn-primary">
-                Our Services
-            </a>
-
+          <p class="eyebrow light"><span></span> CARE THAT COMES TO YOU</p>
+          <h1>Professional care.<br><em>Closer to home.</em></h1>
+          <p class="hero-copy">Quality and compassionate healthcare services, delivered with professionalism and care in the comfort of your home.</p>
+          <div class="hero-actions">
+            <a href="#booking" class="btn btn-gold">Book an appointment <span aria-hidden="true">→</span></a>
+            <a href="#services" class="text-link light-link">Explore our services <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-note"><span class="note-icon" aria-hidden="true">✓</span><span>Professional support with a personal touch</span></div>
         </div>
-
-        <div class="hero-image">
-            <img 
-                src="images/nurse-connect-2.jpg" 
-                alt="Nurse Connect healthcare professional"
-            >
+        <div class="hero-visual">
+          <div class="image-frame"><img src="images/nurse-connect-2.jpg" alt="Nurse Connect healthcare professional"></div>
+          <div class="image-caption"><span class="caption-icon" aria-hidden="true">✚</span><span><strong>Care you can feel confident in</strong><small>Compassion at every step</small></span></div>
+          <span class="visual-outline" aria-hidden="true"></span>
         </div>
-
+      </div>
+      <div class="hero-bottom-line" aria-hidden="true"></div>
     </section>
 
-
-    <!-- Services Section -->
-    <section class="services" id="services">
-
-        <h2>Our Services</h2>
-
-        <div class="service-list">
-
-            <div class="service-card">
-                <h3>IV Hydration Therapy</h3>
-
-                <p>
-                    Professional IV hydration services
-                    provided with care and attention.
-                </p>
-            </div>
-
-
-            <div class="service-card">
-                <h3>IV & IM Medication Administration</h3>
-
-                <p>
-                    Professional medication administration
-                    services provided by qualified healthcare
-                    professionals.
-                </p>
-            </div>
-
-
-            <div class="service-card">
-                <h3>Wound Dressing & Post-Surgical Care</h3>
-
-                <p>
-                    Supportive wound dressing and
-                    post-surgical care for clients.
-                </p>
-            </div>
-
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-heading centered">
+          <p class="eyebrow"><span></span> WHAT WE OFFER</p>
+          <h2>Healthcare services<br><em>with you in mind.</em></h2>
+          <p>Thoughtful healthcare support tailored to your needs, provided with attention and care.</p>
         </div>
-
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-top"><span class="service-icon" aria-hidden="true">＋</span><span class="service-number">01</span></div>
+            <h3>IV Hydration Therapy</h3>
+            <p>Professional IV hydration services provided with care and attention.</p>
+            <span class="card-rule" aria-hidden="true"></span>
+          </article>
+          <article class="service-card featured-card">
+            <div class="service-top"><span class="service-icon" aria-hidden="true">✚</span><span class="service-number">02</span></div>
+            <h3>IV &amp; IM Medication Administration</h3>
+            <p>Medication administration services provided by qualified healthcare professionals.</p>
+            <span class="card-rule" aria-hidden="true"></span>
+          </article>
+          <article class="service-card">
+            <div class="service-top"><span class="service-icon" aria-hidden="true">♡</span><span class="service-number">03</span></div>
+            <h3>Wound Dressing &amp; Post-Surgical Care</h3>
+            <p>Supportive wound dressing and post-surgical care for clients.</p>
+            <span class="card-rule" aria-hidden="true"></span>
+          </article>
+        </div>
+        <p class="service-disclaimer">Please contact our team to discuss your needs and confirm service availability.</p>
+      </div>
     </section>
 
-
-    <!-- About Section -->
-    <section class="about" id="about">
-
-        <div class="about-content">
-
-            <div class="about-image">
-                <img 
-                    src="images/nurse-connect-1.jpg"
-                    alt="Professional Nurse"
-                >
-            </div>
-
-
-            <div class="about-text">
-
-                <h2>Healthcare You Can Trust</h2>
-
-                <p>
-                    Nurse Connect provides professional and
-                    compassionate healthcare services in the
-                    comfort of your home.
-                </p>
-
-                <p>
-                    Our goal is to make quality healthcare
-                    accessible, convenient, and reliable
-                    for every client.
-                </p>
-
-                <a href="#contact" class="btn btn-primary">
-                    Learn More
-                </a>
-
-            </div>
-
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="about-image-main"><img src="images/nurse-connect-1.jpg" alt="Professional nurse providing attentive care"></div>
+          <div class="about-image-accent" aria-hidden="true"></div>
+          <div class="about-stamp"><span>NC</span><small>CARE<br>WITH HEART</small></div>
         </div>
-
+        <div class="about-copy">
+          <p class="eyebrow light"><span></span> ABOUT NURSE CONNECT</p>
+          <h2>Healthcare you can <em>trust.</em></h2>
+          <p>Nurse Connect provides professional and compassionate healthcare services in the comfort of your home.</p>
+          <p>Our goal is to make quality healthcare accessible, convenient, and reliable for every client.</p>
+          <a href="#contact" class="btn btn-outline-light">Speak with our team <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
     </section>
 
-
-    <!-- Why Choose Us Section -->
-    <section class="why-us">
-
-        <div class="why-us-content">
-
-            <div class="why-us-text">
-
-                <h2>Why Choose Nurse Connect?</h2>
-
-                <p>
-                    We are committed to providing convenient,
-                    professional, and compassionate healthcare
-                    services.
-                </p>
-
-                <div class="feature">
-
-                    <h3>Professional Care</h3>
-
-                    <p>
-                        We provide healthcare services with
-                        professionalism and attention to detail.
-                    </p>
-
-                </div>
-
-
-                <div class="feature">
-
-                    <h3>Convenient Home Care</h3>
-
-                    <p>
-                        Receive selected healthcare services
-                        in the comfort of your home.
-                    </p>
-
-                </div>
-
-
-                <div class="feature">
-
-                    <h3>Compassionate Service</h3>
-
-                    <p>
-                        We put the needs and comfort of our
-                        clients at the center of our service.
-                    </p>
-
-                </div>
-
-            </div>
-
-
-            <div class="why-us-image">
-
-                <img
-                    src="images/nurse-connect-3.jpg"
-                    alt="Nurse providing professional healthcare"
-                >
-
-            </div>
-
+    <section class="why section">
+      <div class="container why-grid">
+        <div class="why-copy">
+          <p class="eyebrow"><span></span> THE NURSE CONNECT DIFFERENCE</p>
+          <h2>Care built around<br><em>your comfort.</em></h2>
+          <p class="why-intro">We are committed to providing convenient, professional, and compassionate healthcare services.</p>
+          <div class="feature-list">
+            <article class="feature"><span class="feature-check" aria-hidden="true">✓</span><div><h3>Professional care</h3><p>Healthcare services delivered with professionalism and attention to detail.</p></div></article>
+            <article class="feature"><span class="feature-check" aria-hidden="true">✓</span><div><h3>Convenient home care</h3><p>Receive selected healthcare services in the comfort of your home.</p></div></article>
+            <article class="feature"><span class="feature-check" aria-hidden="true">✓</span><div><h3>Compassionate service</h3><p>We put the needs and comfort of our clients at the centre of our service.</p></div></article>
+          </div>
         </div>
-
+        <div class="why-visual"><img src="images/nurse-connect-3.jpg" alt="Nurse providing professional healthcare"><div class="why-visual-label"><span>✚</span> Personal care. Professional standards.</div></div>
+      </div>
     </section>
 
-
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-
-        <div class="contact-content">
-
-            <h2>Get In Touch</h2>
-
-            <p>
-                Have questions or need more information?
-                Contact Nurse Connect today.
-            </p>
-
-            <a 
-            href="https://wa.me/233544069073?text=Hello%20Nurse%20Connect,%20I%20would%20like%20to%20make%20an%20appointment."
-            class="btn btn-primary"
-            target="_blank"
-            rel="noopener noreferrer"
-> 
-            Book an Appointment
-            </a>
-
-            <p class="phone-contact">
-
-            Call us:
-            <a href="tel:+233544069073">+233 54 406 9073</a>
-
-            </p>
-
+    <section class="booking section" id="booking">
+      <div class="container booking-layout">
+        <div class="booking-intro">
+          <p class="eyebrow"><span></span> REQUEST A HOME VISIT</p>
+          <h2>Let’s arrange<br><em>the care you need.</em></h2>
+          <p>Share a few details with our team. We’ll contact you to discuss your request, confirm availability and agree on the next steps.</p>
+          <div class="booking-assurance"><span aria-hidden="true">✚</span><div><strong>Your request, handled with care</strong><small>Submitting this form sends your details to Nurse Connect through WhatsApp.</small></div></div>
+          <p class="booking-help">Prefer to speak with someone? <a href="tel:+233544069073">Call +233 54 406 9073</a>.</p>
         </div>
 
+        <form class="booking-form" id="bookingForm">
+          <div class="form-heading"><span>BOOKING REQUEST</span><small>Fields marked * are required</small></div>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="fullName">Full name *</label>
+              <input id="fullName" name="fullName" type="text" placeholder="Enter your full name" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="phone">Phone number *</label>
+              <input id="phone" name="phone" type="tel" placeholder="e.g. 024 000 0000" autocomplete="tel" required>
+            </div>
+            <div class="form-field form-field-full">
+              <label for="location">Location / area *</label>
+              <input id="location" name="location" type="text" placeholder="Town, area or landmark" autocomplete="street-address" required>
+            </div>
+            <div class="form-field form-field-full">
+              <label for="service">Service required *</label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Select a service</option>
+                <option>IV Hydration Therapy</option>
+                <option>IV & IM Medication Administration</option>
+                <option>Wound Dressing & Post-Surgical Care</option>
+                <option>Home Nursing Support</option>
+                <option>Elderly Care Assistance</option>
+                <option>Vital Signs Monitoring</option>
+                <option>Postnatal / Mother and Baby Support</option>
+                <option>General Health Support / Consultation</option>
+                <option>Other – please specify below</option>
+              </select>
+              <small class="field-note">All requests are subject to clinical assessment and service availability.</small>
+            </div>
+            <div class="form-field">
+              <label for="preferredDate">Preferred date</label>
+              <input id="preferredDate" name="preferredDate" type="date">
+            </div>
+            <div class="form-field">
+              <label for="preferredTime">Preferred time</label>
+              <select id="preferredTime" name="preferredTime">
+                <option value="Not specified">No preference</option>
+                <option>Morning</option>
+                <option>Afternoon</option>
+                <option>Evening</option>
+              </select>
+            </div>
+            <div class="form-field form-field-full">
+              <label for="details">Additional details <span>(optional)</span></label>
+              <textarea id="details" name="details" rows="4" placeholder="Specify another service or share any useful booking information. Please do not include sensitive medical details here."></textarea>
+            </div>
+          </div>
+          <label class="consent-row"><input type="checkbox" id="consent" required><span>I agree that Nurse Connect may contact me about this booking request. *</span></label>
+          <button class="btn btn-gold booking-submit" type="submit">Send booking request <span aria-hidden="true">→</span></button>
+          <p class="form-privacy">This form sends your request to our WhatsApp contact. Your appointment is not confirmed until our team contacts you.</p>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
     </section>
 
-    </main>
-    
-    <!-- Footer -->
-    <footer>
+    <section class="contact section" id="contact">
+      <div class="container contact-inner">
+        <p class="eyebrow light"><span></span> WE'RE HERE TO HELP</p>
+        <h2>Let’s talk about<br><em>your care.</em></h2>
+        <p>Have questions or need more information? Contact Nurse Connect today.</p>
+        <div class="contact-actions">
+          <a class="btn btn-gold" href="#booking">Book an appointment <span aria-hidden="true">↗</span></a>
+          <a class="contact-phone" href="tel:+233544069073"><span aria-hidden="true">☎</span> +233 54 406 9073</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-        <p>
-            &copy; 2026 Nurse Connect. All rights reserved.
-        </p>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">✚</span><span class="brand-name">Nurse<span>Connect</span><small>HOME HEALTHCARE</small></span></a>
+      <p>Compassionate care, closer to home.</p>
+      <small>© 2026 Nurse Connect. All rights reserved.</small>
+    </div>
+  </footer>
+  <script>
+    const bookingForm = document.getElementById('bookingForm');
+    bookingForm.addEventListener('submit', function (event) {
+      event.preventDefault();
+      if (!bookingForm.reportValidity()) return;
 
-    </footer>
+      const data = new FormData(bookingForm);
+      const message = [
+        'Hello Nurse Connect, I would like to submit a booking request.',
+        '',
+        `Full name: ${data.get('fullName')}`,
+        `Phone number: ${data.get('phone')}`,
+        `Location: ${data.get('location')}`,
+        `Service required: ${data.get('service')}`,
+        `Preferred date: ${data.get('preferredDate') || 'Not specified'}`,
+        `Preferred time: ${data.get('preferredTime')}`,
+        `Additional details: ${data.get('details') || 'None'}`,
+        '',
+        'Please contact me to discuss availability and confirmation.'
+      ].join('\n');
 
+      const whatsappUrl = `https://wa.me/233544069073?text=${encodeURIComponent(message)}`;
+      window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+      document.getElementById('formFeedback').textContent = 'Your booking details are ready in WhatsApp. Please press Send there to submit your request.';
+    });
+  </script>
 </body>
 </html>
